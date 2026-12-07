@@ -12,8 +12,8 @@ namespace address_validation_us_4_dot_net.REST
     /// </summary>
     public class ValidateAddressClient
     {
-        private const string LiveBaseUrl = "https://strial.serviceobjects.com/AV4/";
-        private const string BackupBaseUrl = "https://strialbackup.serviceobjects.com/AV4/";
+        private const string LiveBaseUrl = "https://sws.serviceobjects.com/AV4/";
+        private const string BackupBaseUrl = "https://swsbackup.serviceobjects.com/AV4/";
         private const string TrialBaseUrl = "https://trial.serviceobjects.com/AV4/";
 
         /// <summary>
